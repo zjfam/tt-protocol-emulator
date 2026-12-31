@@ -9,11 +9,11 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+Placeholder: adds two 8-bit inputs. The protocol emulator will replace it.
 
 ## How to test
 
-Explain how to use your project
+Set ui_in and uio_in, then check that uo_out is their sum.
 
 ## External hardware
 
